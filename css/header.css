@@ -1,0 +1,221 @@
+ @import url('https://fonts.googleapis.com/css2?family=Nova+Round&family=Quicksand:wght@500&display=swap');
+
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Nova+Round&family=Quicksand:wght@500&display=swap');
+html{
+  --standardLogoBg: #00687b;
+  --headerBg: #00687b;
+}
+.header {
+  background: url("../img/headerbg.jpg");
+  color: #fff;
+  height: 500px;
+  background-position: 48% 57%;
+  overflow: hidden;
+}
+
+.header .topTxt{
+  font-size: 5em;
+}
+.header .topTxt .lineMargin{
+  --topTxHeadLineMargin: 30px;
+  --topTxHeHei: 40px;
+}
+.header .topTxt .left,
+.header .topTxt .right{
+  width: 50%;
+  font-family: Playfair Display;
+}
+.header .logoPan{
+  --logoSize: 280px;
+  aspect-ratio: 10/8;
+  width: var(--logoSize);
+  position: absolute;
+  bottom: calc(-1* var(--logoSize) /5);
+  border-radius: calc(var(--logoSize)/2) calc(var(--logoSize)/2) 0 0;
+  overflow: hidden;
+}
+
+.header .logoPan .logo{
+  width: 100%;
+  background: var(--headerBg);
+  height: 100%;
+}
+.header .logoPan .logo img{
+  top: -10px;
+  background: var(--headerBg);
+  height: 61%;
+}
+.menuPan{
+  justify-content: space-between;
+  overflow: auto;
+  font-family: "Nova Round";
+  position: sticky;
+  top: 10px;
+  background: var(--headerBg);
+  position: -webkit-sticky;
+  position: sticky;
+  top: -1px;
+  z-index: 1;
+}
+.menuPan .menuList{
+  width: calc(100% - 50px);
+  justify-content: flex-start;
+  overflow: auto;
+/*   scroll-behavior: smooth; */
+/*   -webkit-scroll-behavior: smooth; */
+}
+body{
+/*   display: none; */
+}
+.menuList .menuItem{
+  padding: 10px;
+  cursor: pointer;
+  font-size: 1.1em;
+  transition: all .25s;
+  min-width: 150px;
+  height: 50px;
+}
+.menuList .menuItem span{
+  margin: 2px;
+}
+.menuList .menuItem a{
+  color: #fffd;
+}
+.menuList .menuItem:hover a{
+  color: #fff;
+}
+.seeMore{
+  right: 0;
+  top: 0;
+  position: absolute;
+  background: var(--headerBg);
+  box-shadow: -10px 0 30px var(--headerBg);
+  align-items: flex-end;
+  width: 60px;
+  height: 50px;
+  padding-right: 15px;
+  
+}
+.seeMore span{
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: #fff;
+  margin: 4px 0;
+}
+.seeMore span::after{
+  position: absolute;
+  content: '';
+  width: 2px;
+  aspect-ratio: 1/1;
+  background: #fff;
+  border-radius: 50%;
+  left: -5px;
+}
+/*
+.seeMore span:nth-child(2){
+  width: 10px;
+}
+.seeMore span:nth-child(3){
+  width: 18px;
+} */
+
+/* MENU CSS */
+.menuBox{
+  position: fixed;
+  width: 0px;
+  border-radius: 20px;
+  right: 10px;
+  z-index: 100;
+  background: #f5fafc6b;
+  color: #000c;
+  max-height: calc(100vh - 200px);
+  overflow: auto;
+  transition: all .25s;
+  opacity: 0;
+  z-index: 1000;
+  backdrop-filter: blur(25px);
+  user-select: none;
+  -webkit-user-select: none;
+  /* border: 6px solid #fff; */
+}
+.menuBox.active{
+  width: 300px;
+  box-shadow: -8px 8px 27px #0000004d, inset 3px 3px 1px #ffffff75, inset -2px -2px 0px #0002;
+  opacity: 1;
+}
+.menuBox *{
+  transition: all .25s;
+}
+.menuBox .list{
+  height: 1em;
+  padding: 25px;
+  justify-content: flex-end;
+  transition: all .1s;
+}
+.menuBox .list:hover{
+  background: #0001;
+  cursor: pointer;
+}
+.menuBox .list a{
+  color: #000a;
+  text-decoration: none;
+}
+.menuBox .list .ico{
+  margin-right: 10px;
+}
+.menuBox .list .menuToShow{
+  transform: scale(.7,1);
+  opacity: 0;
+}
+.menuBox .list .menuToShow.active{
+  transform: scale(1,1);
+  opacity: 1;
+  text-align: right;
+}
+@media screen and (max-width: 1000px){
+  
+  .header .topTxt{
+    font-size: 4em;
+  }
+  
+  .header .logoPan{
+    --logoSize: 220px;
+  }
+}
+@media screen and (max-width: 900px){
+  
+  .header .topTxt{
+    font-size: 3em;
+  }
+  
+  .header .logoPan{
+    --logoSize: 220px;
+  }
+  
+  .header {
+    background-position: 48% 56%;
+    background-size: cover;
+  }
+}
+@media screen and (max-width: 700px){
+  
+  .header .topTxt{
+    font-size: 1.8em;
+  }
+  
+  .header .logoPan{
+    --logoSize: 160px;
+  }
+  .header{
+    height: 250px;
+  }
+  .header .topTxt .lineMargin{
+    --topTxHeadLineMargin: 10px;
+    --topTxHeHei: 20px;
+  }
+  .header .logoPan .logo img{
+    top: -5px;
+  }
+  
+}
