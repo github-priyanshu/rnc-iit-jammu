@@ -1,42 +1,48 @@
-.footer{
-  
-}
-.footer a{
+.footer {
+  background: var(--headerBg);
+  color: #fff;
 }
 
-.footer a *{
+.footer a {}
+
+.footer a * {
   margin: 0 5px;
 }
-.footer .knowUs{
+
+.footer .knowUs {
   margin: 20px;
   line-height: 1.9em;
 }
-.footer .downSec > div{
+
+.footer .downSec>div {
   width: 50%;
   height: 300px;
   margin: 20px;
 }
-.footer .downSec .contact{
-  
-  
-}
-.footer .downSec > div a{
+
+.footer .downSec .contact {}
+
+.footer .downSec>div a {
   line-height: 2em;
   text-decoration: none;
-  color: #444;
+  color: #fff;
   text-align: left;
   justify-content: flex-start;
 }
-.footer .downSec .contact .contactMain{
+
+.footer .downSec .contact .contactMain {
   align-items: flex-start;
 }
+.footerBottom {
+    padding: 20px;
+}
 
-@media screen and (max-width: 600px){
+@media screen and (max-width: 600px) {
   .footer .downSec {
     flex-flow: column;
   }
-  
-.footer .downSec > div{
+
+  .footer .downSec>div {
     width: 100%;
     height: max-content;
     padding: 20px;

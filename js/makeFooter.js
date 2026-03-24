@@ -1,77 +1,99 @@
-var footHtml=`
+var footHtml = `
 <div class="lineMargin" m="20px"></div>
+
 <div class="footer flex c w100p">
+
+  <!-- About -->
   <div class="knowUs">
-    <h2>About <b>Big Weddings</b></h2>
-    <div class="lineMargin" m='10px'></div>
-    <p>Over the years, Big Weddings has expanded its services beyond Ranchi and has now become a national-level service provider. Big Weddings has set up branches in various cities across the country and has
-been catering to couples from different cultural backgrounds. Despite the expansion, we perfectly
-manage to maintain local flair and provide clients with an authentic experience of the local culture
-wherever they go.
-<br>
-<br>
-One of the unique selling points of Big Weddings is the ability to personalize the services according to
-the client's requirements. We take time to understand the client's preferences, budget, and cultural
-background to create a bespoke experience that is tailored to the needs.
-<br>
-<br>
-If you're planning a wedding and want an authentic local experience with a touch of elegance and
-sophistication across the country, Big Weddings might just be the perfect choice for you.</p>
+    <h2>About <b>Research & Consultancy</b></h2>
+    <div class="lineMargin" m="10px"></div>
+
+    <p>
+      The Research and Consultancy wing at IIT Jammu fosters innovation,
+      interdisciplinary research, and industry collaboration. With state-of-the-art
+      facilities and expert faculty, the institute supports cutting-edge research
+      addressing real-world challenges.
+      <br><br>
+      The department actively engages with government bodies, industries,
+      and academic institutions to deliver impactful consultancy and
+      technology-driven solutions.
+    </p>
   </div>
+
+  <!-- Bottom Section -->
   <div class="downSec flex w100p">
 
+    <!-- Contact -->
     <div class="contact">
-      <h2>Contact Us <span class="material-symbols-outlined">contact_support</span></h2>
+      <h2>Contact <span class="material-symbols-outlined">contact_support</span></h2>
 
       <div class="contactMain">
-        <a aria-label="Call" target="__blank" href="tel:${phone[0]}" class="conItem flex">
+        <a href="tel:+911912576300" class="conItem flex">
           <span class="material-symbols-outlined">call</span>
-          <span>${phone[0]}</span>
+          <span>+91 191 257 6300</span>
         </a>
-        <a aria-label="Call" target="__blank" href="tel:${phone[1]}" class="conItem flex">
-          <span class="material-symbols-outlined">call</span>
-          <span>${phone[1]}</span>
-        </a>
-        <a aria-label="E-Mail" target="__blank" href="mailto:${email}" class="conItem flex">
-          <span class="material-symbols-outlined">mail</span>
-          <span>${email}</span>
-        </a>
-      </div>
 
+        <a href="mailto:research@iitjammu.ac.in" class="conItem flex">
+          <span class="material-symbols-outlined">mail</span>
+          <span>research@iitjammu.ac.in</span>
+        </a>
+
+        <div class="conItem flex">
+          <span class="material-symbols-outlined">location_on</span>
+          <span>IIT Jammu, Jagti, NH-44, Jammu & Kashmir</span>
+        </div>
+      </div>
     </div>
 
+    <!-- Quick Links -->
     <div class="follow">
-      <h2>Follow Us <span class="material-symbols-outlined">link</span></h2>
+      <h2>Quick Links <span class="material-symbols-outlined">link</span></h2>
 
       <div class="followMain">
-        <a aria-label="facebook" target="__blank" href="${social.facebook}" class="followItem flex ">
-          <ion-icon name="logo-facebook"></ion-icon>
-          facebook
+        <a href="#" class="followItem flex">Research Areas</a>
+        <a href="#" class="followItem flex">Consultancy Projects</a>
+        <a href="#" class="followItem flex">Funded Projects</a>
+        <a href="#" class="followItem flex">Publications</a>
+        <a href="#" class="followItem flex">Labs & Facilities</a>
+        <a href="#" class="followItem flex">Contact Directory</a>
+      </div>
+    </div>
+
+    <!-- Social -->
+    <div class="follow">
+      <h2>Connect <span class="material-symbols-outlined">share</span></h2>
+
+      <div class="followMain">
+        <a target="_blank" href="https://www.facebook.com/iitjammu" class="followItem flex">
+          <ion-icon name="logo-facebook"></ion-icon> Facebook
         </a>
-        <a aria-label="twitter" target="__blank" href="${social.twitter}" class="followItem flex ">
-          <ion-icon name="logo-twitter"></ion-icon>
-          twitter
+
+        <a target="_blank" href="https://twitter.com/iitjammu" class="followItem flex">
+          <ion-icon name="logo-twitter"></ion-icon> Twitter
         </a>
-        <a aria-label="linkedin" target="__blank" href="${social.linkedin}" class="followItem flex ">
-          <ion-icon name="logo-linkedin"></ion-icon>
-          linkedin
+
+        <a target="_blank" href="https://www.linkedin.com/school/iitjammu/" class="followItem flex">
+          <ion-icon name="logo-linkedin"></ion-icon> LinkedIn
         </a>
-        <a aria-label="pinterest" target="__blank" href="${social.pinterest}" class="followItem flex ">
-          <ion-icon name="logo-pinterest"></ion-icon>
-          pinterest
+
+        <a target="_blank" href="https://www.instagram.com/iitjammu/" class="followItem flex">
+          <ion-icon name="logo-instagram"></ion-icon> Instagram
         </a>
-        <a aria-label="instagram" target="__blank" href="${social.instagram}" class="followItem flex ">
-          <ion-icon name="logo-instagram"></ion-icon>
-          instagram
-        </a>
-        <a aria-label="youtube" target="__blank" href="${social.youtube}" class="followItem flex ">
-          <ion-icon name="logo-youtube"></ion-icon>
-          youtube
+
+        <a target="_blank" href="https://www.youtube.com/@IITJammu" class="followItem flex">
+          <ion-icon name="logo-youtube"></ion-icon> YouTube
         </a>
       </div>
-
     </div>
 
   </div>
-</div>`;
-document.body.insertAdjacentHTML("beforeend",footHtml);
+
+  <!-- Bottom Bar -->
+  <div class="footerBottom">
+    <p>© ${new Date().getFullYear()} IIT Jammu | Research & Consultancy. All Rights Reserved.</p>
+  </div>
+
+</div>
+`;
+
+document.body.insertAdjacentHTML("beforeend", footHtml);

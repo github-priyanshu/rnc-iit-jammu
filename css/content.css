@@ -2,7 +2,7 @@
 	padding: 10px;
 	background: #fff;
 	width: calc(100% - 300px);
-	background: radial-gradient(ellipse at 50% 80%, #dee0ff,#afecff );
+	/* background: radial-gradient(ellipse at 50% 80%, #dee0ff,#afecff ); */
 	border-radius: 5px;
 	padding: 50px 0;
 }

@@ -1,4 +1,4 @@
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -6,21 +6,26 @@
   user-select: none;
   -webkit-user-select: none;
 }
-.flex{
+
+.flex {
   display: flex;
   align-items: center;
   justify-content: center;
 }
-.c{
+
+.c {
   flex-flow: column;
 }
-.texCen{
+
+.texCen {
   text-align: center;
 }
-.w100p{
+
+.w100p {
   width: 100%;
 }
-body{
+
+body {
   --lightBg1: #fff;
   --lightBg2: #eee;
   --darkBg1: #111;
@@ -30,28 +35,62 @@ body{
   --darkText3: #333;
   --darkText5: #555;
   min-height: 100vh;
-  background: #fff;
+  background: var(--bg);
+  color: var(--text);
   font-family: sans-serif;
   width: 100%;
-  display: flex;align-items: center;justify-content: flex-start;flex-flow: column;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  flex-flow: column;
   font-family: Quicksand;
 }
-html{ 
+
+/* ── GRID BACKGROUND ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+
+#cursor-glow {
+  position: fixed;
+  width: 480px; height: 480px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(0,104,123,0.09) 0%, transparent 70%);
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  transition: left 0.08s, top 0.08s;
+  z-index: 3;
+}
+
+
+html {
   scroll-behavior: smooth;
   -webkit-scroll-behavior: smooth;
 }
-.forceCenter{ 
+
+.forceCenter {
   top: 50%;
   left: 50%;
-  transform: translate(-50%,-50%);
+  transform: translate(-50%, -50%);
 }
-.noBtn{
+
+.noBtn {
   outline: none;
   border: none;
   background: none;
   cursor: pointer;
 }
-.button{
+
+.button {
   padding: 7px 16px;
   margin: 5px 0;
   border-radius: 99px;
@@ -61,13 +100,14 @@ html{
   filter: hue-rotate(45deg);
 }
 
-.lined{
+.lined {
   text-align: center;
   width: max-content;
   --w: 100px;
 }
+
 .lined::before,
-.lined::after{
+.lined::after {
   content: "";
   position: absolute;
   width: var(--w);
@@ -75,27 +115,32 @@ html{
   background: var(--lightBg1);
   top: 50%;
 }
-.lined::before{
+
+.lined::before {
   left: calc(-1*var(--w));
 }
-.lined::after{
+
+.lined::after {
   right: calc(-1*var(--w));
 }
 
-@media screen and (max-width: 600px){
-  .lined{
+@media screen and (max-width: 600px) {
+  .lined {
     --w: 50px;
   }
 }
 
 
-body > * ::-webkit-scrollbar{
-  width: 0;
-  height: 0;
-}body > * ::-moz-scrollbar{
+body>* ::-webkit-scrollbar {
   width: 0;
   height: 0;
 }
-body *{
-    scrollbar-width: none;
+
+body>* ::-moz-scrollbar {
+  width: 0;
+  height: 0;
+}
+
+body * {
+  scrollbar-width: none;
 }

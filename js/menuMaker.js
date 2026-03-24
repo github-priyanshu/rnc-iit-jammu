@@ -1,11 +1,12 @@
-var menuItem=[
-	[`home`,"Home"],
-	[`add_a_photo`,"Photography"],
-	[`face`,"Make Ups"],
-	[`styler`,"Dress Designs"],
-	[`where_to_vote`,"Venue Designs"],
-	[`back_hand`,"Mehndi"],
-	[`settings_suggest`,"Other Services"],
+var menuItem = [
+    [`home`, "Home"],
+    [`info`, "About"],
+    [`quiz`, "FAQ's"],
+    [`flag`, "Objectives"],
+    [`groups`, "Team"],
+    [`description`, "Documents"],
+    [`article`, "News"],
+    [`contact_mail`, "Contact"]
 ],
 menuBox=op(".menuBox");
 
